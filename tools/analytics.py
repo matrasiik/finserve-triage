@@ -67,7 +67,7 @@ def show_sentiment_trend(consecutive: int = 3):
         sentiments = " → ".join(c["sentiments"])
         print(f"  {yellow}• {c['sender_name']} <{c['sender_email']}>{reset}")
         print(f"    Last {c['consecutive_negative']} tickets: {sentiments}")
-        print(f"    Recommendation: Proactive outreach from account manager before KNF complaint.\n")
+        print(f"    Recommendation: Proactive outreach from account manager before regulatory complaint.\n")
 
 
 def show_systemic_issues(window: int = 60, threshold: int = 3):

@@ -17,7 +17,7 @@ A structured triage result containing:
 - `suggested_assignee` — which team should handle it
 - `estimated_resolution_time` — e.g. `2h`, `24h`, `5 business days`
 - `kb_articles` — list of relevant KB article IDs and titles
-- `draft_response` — ready-to-review response in Polish
+- `draft_response` — ready-to-review response in English
 
 ## Categories
 | Category | Description |
@@ -60,8 +60,8 @@ python demo.py
 ## Edge Cases
 - **No matching KB article**: Still produce triage output, set `kb_articles` to empty list, flag in summary that manual KB lookup needed.
 - **Ambiguous category**: Choose the most urgent/impactful category. Note ambiguity in the summary.
-- **Non-Polish email**: Draft response in the language of the incoming email.
-- **Regulatory threat (KNF, ombudsman, legal)**: Always set priority to `high`, assignee to `compliance`, and note in summary.
+- **Non-English email**: Draft response in English regardless of the incoming email language.
+- **Regulatory threat (FCA, ombudsman, legal)**: Always set priority to `high`, assignee to `compliance`, and note in summary.
 - **API failure**: Log the error, return the raw ticket with `status: triage_failed` for manual processing.
 
 ## Expected Metrics (baseline for improvement)

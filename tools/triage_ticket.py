@@ -14,7 +14,7 @@ Full pipeline:
 
 Usage:
     py tools/triage_ticket.py --ticket data/sample_tickets.json --id TKT-001
-    py tools/triage_ticket.py --text "Nie mogę się zalogować" --sender "Jan Kowalski"
+    py tools/triage_ticket.py --text "I cannot log in to the portal" --sender "John Smith"
     py tools/triage_ticket.py --ticket data/sample_tickets.json --id TKT-001 --variant empathetic
 """
 
@@ -51,7 +51,7 @@ PROMPT_VARIANTS = {
         "response_style": "Use a conversational, personal tone. Show the client they matter, not just their issue.",
     },
     "formal": {
-        "tone_instruction": "Use formal Polish business language (Szanowny Panie/Szanowna Pani). Maintain professional distance.",
+        "tone_instruction": "Use formal English business language (Dear Mr/Ms [Last Name]). Maintain professional distance.",
         "response_style": "Structure the response with numbered points. Reference contract/case numbers explicitly.",
     },
 }
@@ -130,7 +130,7 @@ TRIAGE_TOOL = {
             },
             "draft_response": {
                 "type": "string",
-                "description": "Complete, professional draft response. Write in the same language as the ticket."
+                "description": "Complete, professional draft response. Write in English."
             }
         },
         "required": [
@@ -210,12 +210,12 @@ def send_auto_acknowledge(ticket: dict) -> dict:
     Send immediate receipt confirmation to client.
     In production: call SMTP/SendGrid API.
     """
-    sender_name = (ticket.get("sender_name") or "").split()[0] or "Kliencie"
+    sender_name = (ticket.get("sender_name") or "").split()[0] or "Client"
     ticket_id = ticket.get("id", "N/A")
     sender_email = ticket.get("sender_email", "")
 
-    print(f"  [AUTO-ACK] -> {sender_email} | Ticket #{ticket_id} — potwierdzenie wysłane")
-    # Production: send email with subject "Potwierdzenie przyjęcia zgłoszenia #{ticket_id}"
+    print(f"  [AUTO-ACK] -> {sender_email} | Ticket #{ticket_id} — confirmation sent")
+    # Production: send email with subject "Confirmation of receipt for ticket #{ticket_id}"
     return {"sent": True, "acknowledged_at": datetime.utcnow().isoformat(), "to": sender_email}
 
 # ---------------------------------------------------------------------------
@@ -232,7 +232,7 @@ def check_tone(draft: str, client) -> dict:
         model="claude-haiku-4-5-20251001",
         max_tokens=512,
         system=(
-            "You are a quality reviewer for FinServe, a Polish financial services company. "
+            "You are a quality reviewer for FinServe, a financial services company. "
             "Evaluate customer response drafts for: professional tone, empathy, clarity, "
             "appropriate formality, actionable next steps, no risky/legal admissions, "
             "and correct grammar. Score 1-10. Threshold for auto-send: 7+."
@@ -302,7 +302,7 @@ Your job is to:
 1. Classify incoming support tickets by category and priority
 2. Detect the client's emotional sentiment
 3. Identify relevant knowledge base articles
-4. Draft a professional, empathetic response in the same language as the ticket
+4. Draft a professional, empathetic response in English
 
 TONE INSTRUCTION: {v['tone_instruction']}
 RESPONSE STYLE: {v['response_style']}
@@ -310,7 +310,7 @@ RESPONSE STYLE: {v['response_style']}
 {context}
 
 PRIORITY RULES:
-- high: Regulatory escalation threat (KNF, ombudsman, legal), portal access blocking imminent payment, disbursement overdue
+- high: Regulatory escalation threat (FCA, ombudsman, legal), portal access blocking imminent payment, disbursement overdue
 - medium: Application status after >5 business days, unexplained fees, documentation issues
 - low: General information requests, early repayment queries, non-urgent account updates
 

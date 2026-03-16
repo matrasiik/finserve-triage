@@ -3,72 +3,72 @@
     {
       "id": "TPL-001",
       "category": "loan_application_status",
-      "scenario": "Klient pyta o status wniosku — brak odpowiedzi od ponad tygodnia",
+      "scenario": "Client enquiring about application status — no update received for over a week",
       "tone": "empathetic",
-      "template": "Dzien dobry {sender_name},\n\nDziekuje za kontakt i przepraszam za brak aktualizacji w sprawie Twojego wniosku.\n\nNatychmiast przekazuje Twoja sprawe do zespolu kredytowego z prosba o pilna odpowiedz. Dla kredytow {loan_type} standardowy czas rozpatrzenia wynosi {timeline}. Nasz zespol skontaktuje sie z Toba w ciagu 24 godzin z dokladnym statusem.\n\nStatus wniosku mozesz tez sledzic w portalu klienta (zakladka Moje aplikacje).\n\nPrzepraszam za niedogodnosci i dziekuje za cierpliwosc.\n\nZ powazaniem,\nZespol FinServe"
+      "template": "Dear {sender_name},\n\nThank you for reaching out, and I sincerely apologise for the lack of updates regarding your application.\n\nI am escalating your case to the credit team immediately with a request for an urgent response. The standard processing time for {loan_type} loans is {timeline}. Our team will contact you within 24 hours with a precise status update.\n\nYou can also monitor your application in real time via the client portal (My Applications tab).\n\nI apologise for the inconvenience and thank you for your patience.\n\nKind regards,\nFinServe Support Team"
     },
     {
       "id": "TPL-002",
       "category": "loan_application_status",
-      "scenario": "Klient pyta o status wniosku — standardowe zapytanie",
+      "scenario": "Client enquiring about application status — standard query",
       "tone": "professional",
-      "template": "Dzien dobry {sender_name},\n\nDziekuje za kontakt.\n\nPanski/Pani wniosek jest aktualnie w trakcie rozpatrywania przez nasz zespol kredytowy. Standardowy czas rozpatrzenia wynosi {timeline}. Jesli bedziemy potrzebowac dodatkowych dokumentow, skontaktujemy sie z Toba mailowo w ciagu 48 godzin.\n\nAktualizacje statusu dostepne sa w portalu klienta.\n\nZ powazaniem,\nZespol FinServe"
+      "template": "Dear {sender_name},\n\nThank you for your enquiry.\n\nYour application is currently under review by our credit team. The standard processing time is {timeline}. If we require any additional documents, we will contact you by email within 48 hours.\n\nStatus updates are available in the client portal.\n\nKind regards,\nFinServe Support Team"
     },
     {
       "id": "TPL-003",
       "category": "complaint",
-      "scenario": "Formalna skarga na nieoczekiwane oplaty z grozba eskalacji regulacyjnej",
+      "scenario": "Formal complaint about unexpected charges with regulatory escalation threat",
       "tone": "formal_apologetic",
-      "template": "Szanowny/a {sender_name},\n\nDziekuje za zgloszenie. Traktujemy Twoja skarge z najwyzsza powaga.\n\nTwoja skarga zostala zarejestrowana pod numerem {complaint_id} i przypisana do naszego zespolu ds. zgodnosci. Zobowiazujemy sie do:\n1. Zbadania podstawy naliczenia wskazanych oplat\n2. Udzielenia pisemnej odpowiedzi w terminie 15 dni roboczych\n3. Zwrotu oplat, jesli zostaly naliczone blednie\n\nW razie pytan prosze powolywac sie na numer sprawy: {complaint_id}.\n\nZ powazaniem,\nZespol FinServe\nDepartament Zgodnosci i Obslugi Klienta"
+      "template": "Dear {sender_name},\n\nThank you for bringing this matter to our attention. We take your complaint extremely seriously.\n\nYour complaint has been registered under reference number {complaint_id} and assigned to our compliance team. We are committed to:\n1. Investigating the basis for the charges you have identified\n2. Providing a written response within 15 business days as required by regulation\n3. Refunding any charges found to have been applied in error\n\nWhen contacting us regarding this matter, please quote reference: {complaint_id}.\n\nYours sincerely,\nFinServe Support Team\nCompliance and Client Services Department"
     },
     {
       "id": "TPL-004",
       "category": "complaint",
-      "scenario": "Nieformalna skarga na jakosc obslugi",
+      "scenario": "Informal complaint about service quality",
       "tone": "empathetic",
-      "template": "Dzien dobry {sender_name},\n\nBardzo mi przykro slyszec o Twoich doswiadczeniach. Twoja opinia jest dla nas wazna.\n\nPrzekazalem/am Twoja sprawe do przelozone odpowiedzialnego za jakosc obslugi. Skontaktujemy sie z Toba w ciagu 2 dni roboczych.\n\nDziekuje za podzielenie sie opinia.\n\nZ powazaniem,\nZespol FinServe"
+      "template": "Dear {sender_name},\n\nI am very sorry to hear about your experience. Your feedback is important to us.\n\nI have escalated your case to the manager responsible for service quality, who will contact you within 2 business days.\n\nThank you for taking the time to share your feedback.\n\nKind regards,\nFinServe Support Team"
     },
     {
       "id": "TPL-005",
       "category": "account_management",
-      "scenario": "Brak dostepu do portalu — problem z logowaniem lub resetem hasla",
+      "scenario": "No portal access — login problem or password reset issue",
       "tone": "helpful_urgent",
-      "template": "Dzien dobry {sender_name},\n\nRozumiem, ze to pilna sytuacja i chce pomoc jak najszybciej.\n\nProsze sprobowac zresetowac haslo pod adresem portal.finserve.pl/reset. Jesli email resetujacy nie dociera, sprawdz folder spam lub zadzwon na +48 22 123 4569 (pon.-pt. 8:00-20:00).\n\nAby dokonac platnosci bez dostepu do portalu, mozesz wykonac przelew bankowy na nasze konto: {account_number}, podajac numer umowy w tytule.\n\nJestem do dyspozycji.\n\nZ powazaniem,\nZespol FinServe"
+      "template": "Dear {sender_name},\n\nI understand this is an urgent situation and I want to help as quickly as possible.\n\nPlease try resetting your password at portal.finserve.pl/reset. If the reset email is not arriving, please check your spam folder or call us on +48 22 123 4569 (Mon–Fri 8:00–20:00).\n\nTo make a payment without portal access, you can send a bank transfer to our account: {account_number}, including your contract number in the payment reference.\n\nI am here to help.\n\nKind regards,\nFinServe Support Team"
     },
     {
       "id": "TPL-006",
       "category": "early_repayment",
-      "scenario": "Klient pyta o mozliwosc i warunki wczesniejszej splaty",
+      "scenario": "Client enquiring about the possibility and terms of early repayment",
       "tone": "informative_positive",
-      "template": "Dzien dobry {sender_name},\n\nOczywiscie, wczesniejsza splata jest mozliwa w dowolnym momencie.\n\nWARUNKI OPLAT:\n- W ciagu pierwszych 12 miesiecy: oplata 1% od kwoty splaty\n- Po 12 miesiacach: brak oplaty\n\nJak zlozyc wniosek:\n1. Portal klienta: Moje Umowy > Wczesniejsza splata\n2. Email: operations@finserve.pl\n\nW ciagu 2 dni roboczych otrzymasz zestawienie kwoty do splaty.\n\nZ powazaniem,\nZespol FinServe"
+      "template": "Dear {sender_name},\n\nCertainly — early repayment is available at any time.\n\nFEE SCHEDULE:\n- Within the first 12 months: 1% fee on the amount repaid\n- After 12 months: no fee\n\nHow to submit a request:\n1. Client portal: My Agreements > Early Repayment\n2. Email: operations@finserve.pl\n\nYou will receive a settlement figure within 2 business days.\n\nKind regards,\nFinServe Support Team"
     },
     {
       "id": "TPL-007",
       "category": "payment_repayment",
-      "scenario": "Klient pyta o zmiane daty lub odroczenie platnosci",
+      "scenario": "Client requesting a payment date change or deferral",
       "tone": "professional",
-      "template": "Dzien dobry {sender_name},\n\nOdroczenie platnosci jest mozliwe po spelnieniu warunkow:\n- Brak zaleglosci przez ostatnie 12 miesiecy\n- Wniosek zlozony min. 10 dni roboczych przed terminem\n\nAby zlozyc wniosek: portal klienta > Zarzadzanie kredytem > Odroczenie platnosci. Decyzja w ciagu 3-5 dni roboczych.\n\nZ powazaniem,\nZespol FinServe"
+      "template": "Dear {sender_name},\n\nA payment deferral is available subject to the following conditions:\n- No missed payments in the last 12 months\n- Request submitted at least 10 business days before the due date\n\nTo apply: client portal > Loan Management > Payment Deferral. A decision will be issued within 3–5 business days.\n\nKind regards,\nFinServe Support Team"
     },
     {
       "id": "TPL-008",
       "category": "fees_interest",
-      "scenario": "Klient pyta o oplaty lub oprocentowanie widoczne na wyciagu",
+      "scenario": "Client querying charges or interest rates shown on their statement",
       "tone": "informative",
-      "template": "Dzien dobry {sender_name},\n\nWszystkie oplaty i oprocentowanie sa szczegolowo opisane w umowie kredytowej oraz w harmonogramie oplat dostepnym w portalu klienta (Moj kredyt > Harmonogram oplat).\n\nJesli uwazasz, ze dana oplata jest naliczona blednie, podaj:\n- Date naliczenia\n- Kwote\n- Tytul oplaty z wyciagu\n\nNasz zespol finansowy zbada sprawe w ciagu 3 dni roboczych.\n\nZ powazaniem,\nZespol FinServe"
+      "template": "Dear {sender_name},\n\nAll fees and interest rates are set out in detail in your loan agreement and in the fee schedule available in the client portal (My Loan > Fee Schedule).\n\nIf you believe a charge has been applied incorrectly, please provide:\n- The date the charge was applied\n- The amount\n- The charge description from your statement\n\nOur finance team will investigate within 3 business days.\n\nKind regards,\nFinServe Support Team"
     },
     {
       "id": "TPL-009",
       "category": "disbursement",
-      "scenario": "Klient pyta kiedy srodki wplyna na konto po zatwierdzeniu wniosku",
+      "scenario": "Client asking when funds will arrive following loan approval",
       "tone": "positive_informative",
-      "template": "Dzien dobry {sender_name},\n\nGratulacje zatwierdzonego kredytu!\n\nSrodki zostana przelane na konto wskazane we wniosku w ciagu 2 dni roboczych od zatwierdzenia. Po realizacji przelewu otrzymasz potwierdzenie mailowe.\n\nJesli srodki nie pojawia sie po 3 dniach roboczych: operations@finserve.pl lub +48 22 123 4568.\n\nZ powazaniem,\nZespol FinServe"
+      "template": "Dear {sender_name},\n\nCongratulations on your approved loan!\n\nFunds will be transferred to the account provided in your application within 2 business days of approval. You will receive an email confirmation once the transfer has been initiated.\n\nIf the funds have not arrived after 3 business days: operations@finserve.pl or +48 22 123 4568.\n\nKind regards,\nFinServe Support Team"
     },
     {
       "id": "TPL-010",
       "category": "documentation_required",
-      "scenario": "Klient nie dostarczyl wszystkich wymaganych dokumentow",
+      "scenario": "Client has not submitted all required documents",
       "tone": "helpful",
-      "template": "Dzien dobry {sender_name},\n\nDziekuje za zlozenie wniosku. Aby kontynuowac jego rozpatrzenie, potrzebujemy nastepujacych dokumentow:\n\n{document_list}\n\nProsze przeslac dokumenty przez portal klienta lub jako poswiadczone kopie. Po otrzymaniu kompletu dokumentow przetwarzanie zostanie wznowione w ciagu 2 dni roboczych.\n\nZ powazaniem,\nZespol FinServe"
+      "template": "Dear {sender_name},\n\nThank you for submitting your application. In order to proceed with the review, we require the following documents:\n\n{document_list}\n\nPlease submit the documents via the client portal or as certified copies. Once we have received the complete set, processing will resume within 2 business days.\n\nKind regards,\nFinServe Support Team"
     }
   ]
 }

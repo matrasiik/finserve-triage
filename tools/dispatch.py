@@ -1,14 +1,14 @@
 """
-FinServe — logika auto-dispatch ticketów.
+FinServe — ticket auto-dispatch logic.
 
-Reguły:
-- AUTO-SEND:   priorytet LOW + sentiment positive/neutral + kategoria z bezpiecznej listy
-- HUMAN REVIEW: priorytet HIGH, angry/frustrated, skarga, spór o opłaty, account_management
+Rules:
+- AUTO-SEND:   LOW priority + positive/neutral sentiment + category on safe list
+- HUMAN REVIEW: HIGH priority, angry/frustrated, complaint, fee dispute, account_management
 """
 
 from datetime import datetime
 
-# Kategorie które mogą być auto-wysłane (tylko jeśli spełnione też inne warunki)
+# Categories eligible for auto-send (only when other conditions are also met)
 AUTO_SEND_CATEGORIES = {
     "early_repayment",
     "documentation_required",
@@ -17,7 +17,7 @@ AUTO_SEND_CATEGORIES = {
     "loan_application_status",
 }
 
-# Kategorie zawsze wymagające człowieka
+# Categories that always require a human agent
 HUMAN_REQUIRED_CATEGORIES = {
     "complaint",
     "fees_interest",
@@ -27,36 +27,36 @@ HUMAN_REQUIRED_CATEGORIES = {
 
 def decide_dispatch(result: dict) -> dict:
     """
-    Zwraca dict z:
+    Returns a dict with:
       - action: 'auto_send' | 'human_review'
-      - reason: dlaczego
+      - reason: why this decision was made
     """
     priority = result.get("priority", "")
     sentiment = result.get("sentiment", "")
     category = result.get("category", "")
 
-    # Zawsze human review
+    # Always escalate to human review
     if priority == "high":
-        return {"action": "human_review", "reason": f"Priorytet HIGH — wymaga weryfikacji agenta"}
+        return {"action": "human_review", "reason": f"HIGH priority — requires agent review"}
 
     if sentiment in ("angry", "frustrated"):
-        return {"action": "human_review", "reason": f"Klient {sentiment} — ryzyko eskalacji"}
+        return {"action": "human_review", "reason": f"Client is {sentiment} — escalation risk"}
 
     if category in HUMAN_REQUIRED_CATEGORIES:
-        return {"action": "human_review", "reason": f"Kategoria '{category}' zawsze wymaga agenta"}
+        return {"action": "human_review", "reason": f"Category '{category}' always requires an agent"}
 
-    # Auto-send: low priority + pozytywny/neutralny + bezpieczna kategoria
+    # Auto-send: low priority + positive/neutral sentiment + safe category
     if priority == "low" and sentiment in ("positive", "neutral") and category in AUTO_SEND_CATEGORIES:
-        return {"action": "auto_send", "reason": f"Standardowe zapytanie — LOW/{sentiment}/{category}"}
+        return {"action": "auto_send", "reason": f"Standard enquiry — LOW/{sentiment}/{category}"}
 
-    # Medium priority — human review dla pewności
-    return {"action": "human_review", "reason": f"Priorytet MEDIUM — weryfikacja zalecana"}
+    # Medium priority — human review to be safe
+    return {"action": "human_review", "reason": f"MEDIUM priority — agent review recommended"}
 
 
 def mock_send_email(result: dict) -> dict:
     """
-    Symuluje wysłanie emaila do klienta.
-    W produkcji: SMTP / SendGrid / Gmail API.
+    Simulates sending an email to the client.
+    In production: SMTP / SendGrid / Gmail API.
     """
     sent_at = datetime.utcnow().isoformat()
     print(f"  [AUTO-SEND] -> {result.get('sender_email')} | {result.get('original_subject')[:50]}")
@@ -70,8 +70,8 @@ def mock_send_email(result: dict) -> dict:
 
 def dispatch(result: dict) -> dict:
     """
-    Główna funkcja: decyduje i wykonuje akcję.
-    Zwraca wynik z dodanym polem 'dispatch'.
+    Main function: makes the dispatch decision and executes the action.
+    Returns the result dict with an added 'dispatch' field.
     """
     decision = decide_dispatch(result)
 

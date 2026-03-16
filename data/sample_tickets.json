@@ -4,8 +4,8 @@
       "id": "TKT-001",
       "sender_name": "Marek Kowalski",
       "sender_email": "m.kowalski@techsolutions.pl",
-      "subject": "Brak decyzji kredytowej po 2 tygodniach — kiedy dostanę odpowiedź?",
-      "body": "Dzień dobry,\n\nZłożyłem wniosek o kredyt dla mojej firmy TechSolutions Sp. z o.o. dwa tygodnie temu na kwotę 350 000 PLN. Do tej pory nie otrzymałem żadnej informacji ani decyzji. Nie wiem nawet czy wniosek w ogóle do Państwa dotarł. Wysłałem wszystkie wymagane dokumenty razem z wnioskiem.\n\nProszę o pilną informację — kiedy mogę spodziewać się decyzji? Mam zaplanowane inwestycje, które zależą od tej decyzji i nie mogę czekać w nieskończoność.\n\nPozdrawiam,\nMarek Kowalski\nPrezes TechSolutions Sp. z o.o.",
+      "subject": "No credit decision after 2 weeks — when will I receive a response?",
+      "body": "Good morning,\n\nI submitted a loan application for my company TechSolutions Sp. z o.o. two weeks ago for the amount of 350,000 PLN. I have not received any information or decision to date. I do not even know whether the application reached you at all. I submitted all required documents together with the application.\n\nI would appreciate an urgent update — when can I expect a decision? I have investments planned that depend on this decision and I cannot wait indefinitely.\n\nKind regards,\nMarek Kowalski\nCEO, TechSolutions Sp. z o.o.",
       "received_at": "2026-03-16T09:14:00Z",
       "channel": "email"
     },
@@ -13,28 +13,37 @@
       "id": "TKT-002",
       "sender_name": "Anna Nowak",
       "sender_email": "anna.nowak@gmail.com",
-      "subject": "Nie mogę zalogować się do portalu — jutro termin spłaty!",
-      "body": "Witam,\n\nOd wczoraj nie mogę zalogować się do portalu klientów. Próbowałam zresetować hasło ale nie dochodzi do mnie email resetujący. Sprawdziłam spam — nic tam nie ma.\n\nTo jest bardzo pilne, bo jutro mam termin spłaty raty i chcę zapłacić przez portal. Nie chcę mieć opóźnienia w spłacie.\n\nProszę o szybką pomoc!\n\nAnna Nowak\nNumer klienta: 789456",
+      "subject": "Cannot log in to the portal — payment due tomorrow!",
+      "body": "Hello,\n\nSince yesterday I have been unable to log in to the client portal. I tried resetting my password but the reset email is not arriving. I have checked my spam folder — nothing there.\n\nThis is very urgent as my loan repayment is due tomorrow and I want to pay through the portal. I do not want to have a late payment on my record.\n\nPlease help urgently!\n\nAnna Nowak\nClient number: 789456",
       "received_at": "2026-03-16T11:32:00Z",
       "channel": "email"
     },
     {
       "id": "TKT-003",
-      "sender_name": "Piotr Wiśniewski",
+      "sender_name": "Piotr Wisniewski",
       "sender_email": "p.wisniewski@budpol.com",
-      "subject": "SKARGA: Naliczone opłaty których nie rozumiem — żądam wyjaśnienia",
-      "body": "Szanowni Państwo,\n\nZ absolutnym oburzeniem stwierdzam, że na moim wyciągu za marzec 2026 pojawiły się dwie opłaty, o których nikt mnie nie informował:\n1. Opłata administracyjna: 150 PLN\n2. Opłata za 'obsługę dodatkową': 75 PLN\n\nNigdzie w mojej umowie nie ma mowy o tych opłatach. Nikt mnie nie poinformował o ich wprowadzeniu. To jest niedopuszczalne i prawdopodobnie niezgodne z prawem.\n\nŻądam:\n1. Natychmiastowego wyjaśnienia podstawy prawnej tych opłat\n2. Zwrotu pobranych środków\n3. Pisemnego potwierdzenia, że nie będą naliczane w przyszłości\n\nJeśli nie otrzymam satysfakcjonującej odpowiedzi w ciągu 48 godzin, złożę skargę do KNF oraz rzecznika finansowego.\n\nPiotr Wiśniewski\nDyrektor Finansowy, BudPol Sp. z o.o.\nNumer umowy: FIN-2024-8821",
+      "subject": "COMPLAINT: Charges applied that I do not understand — I demand an explanation",
+      "body": "Dear Sir/Madam,\n\nI am writing with absolute outrage to inform you that two charges have appeared on my March 2026 statement that nobody informed me about:\n1. Administration fee: 150 PLN\n2. 'Additional service' fee: 75 PLN\n\nNowhere in my contract is there any mention of these charges. I was never informed of their introduction. This is unacceptable and likely unlawful.\n\nI demand:\n1. Immediate explanation of the legal basis for these charges\n2. A refund of the amounts deducted\n3. Written confirmation that these charges will not be applied in future\n\nIf I do not receive a satisfactory response within 48 hours, I will file a complaint with the FCA and the Financial Ombudsman.\n\nPiotr Wisniewski\nCFO, BudPol Sp. z o.o.\nContract number: FIN-2024-8821",
       "received_at": "2026-03-16T14:07:00Z",
       "channel": "email"
     },
     {
       "id": "TKT-004",
-      "sender_name": "Katarzyna Wróbel",
+      "sender_name": "Katarzyna Wrobel",
       "sender_email": "k.wrobel@prywatna.pl",
-      "subject": "Pytanie o możliwość wcześniejszej spłaty kredytu",
-      "body": "Dzień dobry,\n\nMam kredyt gotówkowy od 8 miesięcy (umowa nr RET-2025-4412). Niedawno dostałam premię w pracy i zastanawiam się nad wcześniejszą spłatą całego kredytu lub jego części.\n\nChciałabym wiedzieć:\n- Czy jest możliwa wcześniejsza spłata?\n- Czy są jakieś opłaty za wcześniejszą spłatę?\n- Jak to zrobić technicznie?\n\nDziękuję za odpowiedź,\nKatarzyna Wróbel",
+      "subject": "Question about early loan repayment options",
+      "body": "Good morning,\n\nI have had a personal loan for 8 months (contract no. RET-2025-4412). I recently received a bonus at work and I am considering early repayment of the full loan or a partial overpayment.\n\nI would like to know:\n- Is early repayment possible?\n- Are there any fees for early repayment?\n- What is the process for doing this?\n\nThank you for your response,\nKatarzyna Wrobel",
       "received_at": "2026-03-16T15:55:00Z",
       "channel": "portal"
+    },
+    {
+      "id": "TKT-005",
+      "sender_name": "Katarzyna Wrobel",
+      "sender_email": "k.wrobel@prywatna.pl",
+      "subject": "I would like to repay the full loan",
+      "body": "Good morning,\n\nThis is regarding what we discussed previously. I have decided — I would like to repay the full outstanding loan balance. I agree to the fee you mentioned in your last message.\n\nWhat do I need to do next?\n\nKatarzyna Wrobel",
+      "received_at": "2026-03-16T17:20:00Z",
+      "channel": "email"
     },
     {
       "id": "TKT-006",
@@ -49,18 +58,9 @@
       "id": "TKT-007",
       "sender_name": "Marek Kowalski",
       "sender_email": "m.kowalski@techsolutions.pl",
-      "subject": "Brak decyzji kredytowej po 2 tygodniach — kiedy dostanę odpowiedź?",
-      "body": "Dzień dobry,\n\nPrzesyłam ponownie wiadomość — nie wiem czy poprzedni email dotarł. Wciąż czekam na decyzję w sprawie kredytu dla TechSolutions Sp. z o.o.\n\nPozdrawiam,\nMarek Kowalski",
+      "subject": "No credit decision after 2 weeks — when will I receive a response?",
+      "body": "Good morning,\n\nI am resending this message as I am not sure whether my previous email was received. I am still waiting for a decision regarding the loan application for TechSolutions Sp. z o.o.\n\nKind regards,\nMarek Kowalski",
       "received_at": "2026-03-16T09:47:00Z",
-      "channel": "email"
-    },
-    {
-      "id": "TKT-005",
-      "sender_name": "Katarzyna Wróbel",
-      "sender_email": "k.wrobel@prywatna.pl",
-      "subject": "Chcę spłacić cały kredyt",
-      "body": "Dzień dobry,\n\nChodzi o to co omawiałyśmy ostatnio. Zdecydowałam — chcę spłacić całą kwotę kredytu. Zgadzam się na opłatę o której Pani pisała.\n\nCo mam teraz zrobić?\n\nKatarzyna Wróbel",
-      "received_at": "2026-03-16T17:20:00Z",
       "channel": "email"
     }
   ]
