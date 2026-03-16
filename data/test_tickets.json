@@ -1,0 +1,454 @@
+{
+  "tickets": [
+    {
+      "id": "TEST-001",
+      "sender_name": "Adam Zielinski",
+      "sender_email": "a.zielinski@konstrukt.pl",
+      "subject": "Status wniosku kredytowego — minął tydzień",
+      "body": "Dzień dobry,\n\nTydzień temu złożyłem wniosek o kredyt obrotowy dla firmy Konstrukt Sp. z o.o. na kwotę 120 000 PLN. Nie otrzymałem żadnego potwierdzenia ani aktualizacji statusu.\n\nProszę o informację — czy wniosek dotarł?\n\nPozdrawiam,\nAdam Zielinski",
+      "received_at": "2026-03-16T08:00:00Z",
+      "channel": "email"
+    },
+    {
+      "id": "TEST-002",
+      "sender_name": "Beata Kaminska",
+      "sender_email": "beata.kaminska@gmail.com",
+      "subject": "Kiedy wpłyną pieniądze z kredytu?",
+      "body": "Witam,\n\nDecyzja kredytowa została wydana 3 dni temu — kredyt zatwierdzony. Jednak do tej pory nie widzę środków na koncie bankowym.\n\nKiedy nastąpi wypłata? Potrzebuję tych środków pilnie na zakup sprzętu.\n\nBeata Kaminska\nNr umowy: RET-2026-1234",
+      "received_at": "2026-03-16T08:10:00Z",
+      "channel": "email"
+    },
+    {
+      "id": "TEST-003",
+      "sender_name": "Cezary Nowicki",
+      "sender_email": "c.nowicki@inovatech.pl",
+      "subject": "Jakie dokumenty są wymagane do kredytu inwestycyjnego SME?",
+      "body": "Dzień dobry,\n\nPlanujemy złożyć wniosek o kredyt inwestycyjny dla naszej firmy (zatrudnienie: 45 osób, obrót roczny ok. 8 mln PLN). Chciałbym dowiedzieć się, jakie dokumenty finansowe i prawne będą potrzebne.\n\nPozdrawiam,\nCezary Nowicki\nPrezes InnovaTech Sp. z o.o.",
+      "received_at": "2026-03-16T08:20:00Z",
+      "channel": "portal"
+    },
+    {
+      "id": "TEST-004",
+      "sender_name": "Dorota Lewandowska",
+      "sender_email": "d.lewandowska@prywatna.pl",
+      "subject": "Zmiana daty spłaty raty",
+      "body": "Dzień dobry,\n\nMam kredyt gotówkowy (nr RET-2025-9981) i chciałabym zmienić datę spłaty raty z 15. na 28. każdego miesiąca. Moja wypłata wpływa pod koniec miesiąca, więc obecna data jest dla mnie problematyczna.\n\nCzy jest to możliwe?\n\nDorota Lewandowska",
+      "received_at": "2026-03-16T08:30:00Z",
+      "channel": "email"
+    },
+    {
+      "id": "TEST-005",
+      "sender_name": "Edmund Wojcik",
+      "sender_email": "e.wojcik@budexpo.com",
+      "subject": "PILNE: Brak dostępu do portalu — termin spłaty dziś!",
+      "body": "POMOCY!\n\nDziś jest ostatni dzień na spłatę raty kredytu (35 000 PLN). Od rana nie mogę się zalogować do portalu. Próbowałem zresetować hasło — mail nie dochodzi.\n\nJeśli nie zapłacę dziś, będzie opóźnienie na BIK! Proszę o NATYCHMIASTOWĄ pomoc!\n\nEdmund Wojcik\nNr klienta: 456789",
+      "received_at": "2026-03-16T08:40:00Z",
+      "channel": "email"
+    },
+    {
+      "id": "TEST-006",
+      "sender_name": "Felicja Kowalczyk",
+      "sender_email": "f.kowalczyk@gmail.com",
+      "subject": "Skarga na zachowanie pracownika",
+      "body": "Szanowni Państwo,\n\nPiszę ze skargą na pracownika Państwa firmy, który rozmawiał ze mną przez telefon wczoraj. Był nieuprzejmy, przerywał mi i bagatelizował moje pytania dotyczące opłat za prowadzenie konta kredytowego.\n\nTakie zachowanie jest niedopuszczalne. Oczekuję oficjalnego przeprosin i wyjaśnienia sytuacji.\n\nFelicja Kowalczyk\nNr klienta: 123456",
+      "received_at": "2026-03-16T08:50:00Z",
+      "channel": "email"
+    },
+    {
+      "id": "TEST-007",
+      "sender_name": "Grzegorz Adamski",
+      "sender_email": "g.adamski@polbud.pl",
+      "subject": "Zapytanie o wakacje kredytowe",
+      "body": "Dzień dobry,\n\nNasza firma przechodzi przez trudny okres — straciliśmy dużego kontrahenta i mamy przejściowe problemy z płynnością. Mamy kredyt SME (SME-2025-4421, rata 8 500 PLN miesięcznie).\n\nCzy istnieje możliwość zastosowania wakacji kredytowych na 2-3 miesiące? Jakie są warunki?\n\nPozdrawiam,\nGrzegorz Adamski",
+      "received_at": "2026-03-16T09:00:00Z",
+      "channel": "portal"
+    },
+    {
+      "id": "TEST-008",
+      "sender_name": "Hanna Zawadzka",
+      "sender_email": "h.zawadzka@textilpro.pl",
+      "subject": "Oprocentowanie kredytu — pytanie o WIBOR",
+      "body": "Witam,\n\nMam pytanie dotyczące oprocentowania mojego kredytu inwestycyjnego (FIN-2025-7731). Na wyciągu widzę oprocentowanie 8.75%, ale w umowie było napisane WIBOR 3M + marża 2.5%.\n\nCzy oprocentowanie jest prawidłowo naliczane? WIBOR 3M jest teraz niższy niż rok temu.\n\nHanna Zawadzka",
+      "received_at": "2026-03-16T09:10:00Z",
+      "channel": "email"
+    },
+    {
+      "id": "TEST-009",
+      "sender_name": "Igor Pietrzak",
+      "sender_email": "i.pietrzak@devsoft.io",
+      "subject": "Wcześniejsza spłata — kiedy i jak",
+      "body": "Cześć,\n\nChciałbym dowiedzieć się o możliwości wcześniejszej spłaty kredytu inwestycyjnego (umowa FIN-2026-0091). Mam wolne środki i zastanawiam się nad nadpłatą lub całkowitą spłatą.\n\nJaka jest procedura? Czy jest jakaś prowizja? Ile z góry muszę poinformować?\n\nDzięki,\nIgor",
+      "received_at": "2026-03-16T09:20:00Z",
+      "channel": "portal"
+    },
+    {
+      "id": "TEST-010",
+      "sender_name": "Jolanta Malinowska",
+      "sender_email": "j.malinowska@sklep24.pl",
+      "subject": "Potrzebuję zaświadczenia o spłacie kredytu",
+      "body": "Dzień dobry,\n\nSpłaciłam kredyt gotówkowy w zeszłym miesiącu (umowa RET-2024-3312). Potrzebuję zaświadczenia o terminowej spłacie kredytu do celów bankowych (staram się o kredyt hipoteczny).\n\nJak mogę je uzyskać i ile to zajmie?\n\nJolanta Malinowska",
+      "received_at": "2026-03-16T09:30:00Z",
+      "channel": "email"
+    },
+    {
+      "id": "TEST-011",
+      "sender_name": "Krzysztof Wojciechowski",
+      "sender_email": "k.wojciechowski@metacorp.pl",
+      "subject": "Wniosek o kredyt odrzucony — proszę o wyjaśnienie",
+      "body": "Szanowni Państwo,\n\nOtrzymałem informację o odrzuceniu wniosku kredytowego dla firmy MetaCorp bez podania konkretnego powodu. Firma działa od 4 lat, ma stabilne obroty i brak zaległości podatkowych.\n\nProszę o pisemne uzasadnienie decyzji. Chciałbym złożyć ponowny wniosek z uzupełnioną dokumentacją.\n\nKrzysztof Wojciechowski",
+      "received_at": "2026-03-16T09:40:00Z",
+      "channel": "email"
+    },
+    {
+      "id": "TEST-012",
+      "sender_name": "Laura Kaczmarek",
+      "sender_email": "l.kaczmarek@hotmail.com",
+      "subject": "Aktualizacja adresu zamieszkania",
+      "body": "Dzień dobry,\n\nPrzeprowadzałam się i chcę zaktualizować adres zamieszkania w Państwa systemie.\n\nNowy adres: ul. Kwiatowa 12/4, 00-123 Warszawa\n\nCo muszę zrobić? Czy potrzebne są jakieś dokumenty?\n\nLaura Kaczmarek\nNr klienta: 654321",
+      "received_at": "2026-03-16T09:50:00Z",
+      "channel": "portal"
+    },
+    {
+      "id": "TEST-013",
+      "sender_name": "Marek Kowalski",
+      "sender_email": "m.kowalski@techsolutions.pl",
+      "subject": "PILNE: Jeszcze raz — wniosek kredytowy bez odpowiedzi!",
+      "body": "Dzień dobry,\n\nPO RAZ TRZECI piszę w sprawie wniosku kredytowego złożonego ponad 2 tygodnie temu. Nikt mi nie odpowiada. To jest skandal — zamierzam złożyć skargę do KNF jeśli w ciągu 24h nie otrzymam odpowiedzi.\n\nMarek Kowalski\nTechSolutions Sp. z o.o.",
+      "received_at": "2026-03-16T10:00:00Z",
+      "channel": "email"
+    },
+    {
+      "id": "TEST-014",
+      "sender_name": "Natalia Grabowska",
+      "sender_email": "n.grabowska@fashionstore.pl",
+      "subject": "Opłata za przewalutowanie — skąd?",
+      "body": "Dzień dobry,\n\nNa wyciągu z tego miesiąca widzę opłatę 89 PLN za 'przewalutowanie'. Mam kredyt w złotówkach — skąd opłata za przewalutowanie?\n\nNigdzie w umowie nie znalazłam takiej pozycji. Proszę o wyjaśnienie.\n\nNatalia Grabowska\nNr umowy: RET-2025-6612",
+      "received_at": "2026-03-16T10:10:00Z",
+      "channel": "email"
+    },
+    {
+      "id": "TEST-015",
+      "sender_name": "Olgierd Szymanski",
+      "sender_email": "o.szymanski@transport99.pl",
+      "subject": "Nie mogę pobrać umowy kredytowej z portalu",
+      "body": "Witam,\n\nPróbuję pobrać swoją umowę kredytową z portalu klienta, ale po kliknięciu 'Pobierz PDF' nic się nie dzieje. Sprawdziłem w Chrome i Firefoxie — ten sam problem.\n\nPotrzebuję umowy do banku. Co mam zrobić?\n\nOlgierd Szymanski",
+      "received_at": "2026-03-16T10:20:00Z",
+      "channel": "portal"
+    },
+    {
+      "id": "TEST-016",
+      "sender_name": "Patrycja Wróblewska",
+      "sender_email": "p.wroblewska@agencjaPR.pl",
+      "subject": "Ubezpieczenie do kredytu — czy jest obowiązkowe?",
+      "body": "Dzień dobry,\n\nSkładam wniosek o kredyt gotówkowy. Pracownik powiedział mi, że ubezpieczenie jest 'wymagane'. Czytałam jednak, że nie można uzależniać udzielenia kredytu od zakupu ubezpieczenia.\n\nCzy ubezpieczenie jest naprawdę obowiązkowe? Jakie są warunki jeśli zrezygnuję?\n\nPatrycja Wróblewska",
+      "received_at": "2026-03-16T10:30:00Z",
+      "channel": "email"
+    },
+    {
+      "id": "TEST-017",
+      "sender_name": "Rafal Pawlowski",
+      "sender_email": "r.pawlowski@rpautogroup.pl",
+      "subject": "Czy mogę wziąć drugi kredyt mając już jeden?",
+      "body": "Cześć,\n\nMam aktualnie kredyt SME (zostało mi 18 miesięcy spłaty). Interesuje mnie dodatkowe finansowanie na nową inwestycję.\n\nCzy mogę złożyć wniosek o drugi kredyt jednocześnie spłacając pierwszy?\n\nRafal Pawlowski",
+      "received_at": "2026-03-16T10:40:00Z",
+      "channel": "portal"
+    },
+    {
+      "id": "TEST-018",
+      "sender_name": "Sylwia Dabrowska",
+      "sender_email": "s.dabrowska@medclinic.pl",
+      "subject": "Dziękuję za sprawną obsługę!",
+      "body": "Dzień dobry,\n\nChciałam podziękować za bardzo sprawną i profesjonalną obsługę przy udzieleniu kredytu inwestycyjnego dla naszej kliniki. Pani Monika z Waszego zespołu była wyjątkowo pomocna.\n\nCzuję się pewnie z Waszym wsparciem. Polecę FinServe znajomym przedsiębiorcom.\n\nSylwia Dąbrowska\nMedClinic Sp. z o.o.",
+      "received_at": "2026-03-16T10:50:00Z",
+      "channel": "email"
+    },
+    {
+      "id": "TEST-019",
+      "sender_name": "Tomasz Krawczyk",
+      "sender_email": "t.krawczyk@krawczykbudowlana.pl",
+      "subject": "Prośba o restrukturyzację zadłużenia",
+      "body": "Szanowni Państwo,\n\nMoja firma Krawczyk Budowlana przeżywa trudności finansowe z powodu opóźnienia płatności od dużego kontrahenta (Generalna Dyrekcja Dróg). Mam zaległość w spłacie dwóch rat kredytu SME (SME-2024-2211).\n\nProszę o kontakt w celu omówienia możliwości restrukturyzacji zadłużenia — chciałbym uniknąć wypowiedzenia umowy.\n\nTomasz Krawczyk",
+      "received_at": "2026-03-16T11:00:00Z",
+      "channel": "email"
+    },
+    {
+      "id": "TEST-020",
+      "sender_name": "Urszula Borkowska",
+      "sender_email": "u.borkowska@cateringplus.pl",
+      "subject": "Brak potwierdzenia złożenia dokumentów",
+      "body": "Dzień dobry,\n\nTydzień temu wysłałam emailem komplet dokumentów do wniosku kredytowego (wyceny, bilanse, PIT za 3 lata). Nie otrzymałam żadnego potwierdzenia odbioru.\n\nCzy dokumenty dotarły? Numer wniosku: SME-APPL-2026-0892.\n\nUrszula Borkowska",
+      "received_at": "2026-03-16T11:10:00Z",
+      "channel": "email"
+    },
+    {
+      "id": "TEST-021",
+      "sender_name": "Waldemar Mrozek",
+      "sender_email": "w.mrozek@mrozekpharma.pl",
+      "subject": "VIP klient — zmiana rachunku bankowego",
+      "body": "Szanowni Państwo,\n\nW związku z reorganizacją finansów spółki zmieniamy główne konto bankowe. Proszę o aktualizację numeru konta do przelewów spłat kredytów (mamy 3 aktywne umowy).\n\nNowy numer konta: PL 61 1090 1014 0000 0712 3456 7890 (Bank Pekao S.A.)\n\nProszę o potwierdzenie zmiany.\n\nWaldemar Mróżek\nPrezes, Mrozek Pharma Sp. z o.o.",
+      "received_at": "2026-03-16T11:20:00Z",
+      "channel": "email"
+    },
+    {
+      "id": "TEST-022",
+      "sender_name": "Xenia Nowicka",
+      "sender_email": "xenia.nowicka@techstartup.io",
+      "subject": "Good morning — question about loan for startup",
+      "body": "Good morning,\n\nI'm the CEO of a tech startup (18 months old, 12 employees, ARR 600k PLN). We're looking for growth financing of 300,000 PLN.\n\nDo you offer loans for startups? What are the minimum requirements?\n\nBest regards,\nXenia Nowicka",
+      "received_at": "2026-03-16T11:30:00Z",
+      "channel": "email"
+    },
+    {
+      "id": "TEST-023",
+      "sender_name": "Promotions Team",
+      "sender_email": "promo@finanse-natychmiastowe.xyz",
+      "subject": "Pożyczka 50 000 PLN w 5 minut — bez dokumentów!",
+      "body": "Szanowny Kliencie,\n\nMamy dla Ciebie OFERTĘ SPECJALNĄ — pożyczka do 50 000 PLN w 5 MINUT bez sprawdzania historii kredytowej!\n\nZarejestruj się teraz: http://bit.ly/pozyczka-szybka\n\nOferta ważna 24h. Nie przegap!\n\nZespół Promocji",
+      "received_at": "2026-03-16T11:35:00Z",
+      "channel": "email"
+    },
+    {
+      "id": "TEST-024",
+      "sender_name": "Zbigniew Wisniewski",
+      "sender_email": "z.wisniewski@logistyka24.pl",
+      "subject": "Podwójna rata pobrana z konta!",
+      "body": "Z ABSOLUTNYM OBURZENIEM informuję, że w tym miesiącu pobrano mi DWUKROTNIE ratę kredytu: 16 marca i 17 marca, oba razy po 4 200 PLN!\n\nŁącznie strata 4 200 PLN! Żądam NATYCHMIASTOWEGO zwrotu nienależnie pobranej kwoty i wyjaśnienia jak do tego doszło!\n\nJeśli pieniądze nie wrócą na konto do jutra — idę do rzecznika finansowego!\n\nZbigniew Wisniewski\nNr konta: ...4521",
+      "received_at": "2026-03-16T11:45:00Z",
+      "channel": "email"
+    },
+    {
+      "id": "TEST-025",
+      "sender_name": "Anna Kowalczyk",
+      "sender_email": "a.kowalczyk@stylfryzur.pl",
+      "subject": "Ile jeszcze rat zostało do spłaty?",
+      "body": "Dzień dobry,\n\nNie mogę znaleźć tej informacji w portalu. Ile rat kredytu mi jeszcze pozostało? Mam kredyt gotówkowy RET-2024-8812. Chciałabym wiedzieć ile dokładnie jestem winna.\n\nAnna Kowalczyk",
+      "received_at": "2026-03-16T12:00:00Z",
+      "channel": "portal"
+    },
+    {
+      "id": "TEST-026",
+      "sender_name": "Boris Ivanov",
+      "sender_email": "b.ivanov@eurotrading.pl",
+      "subject": "Dokumenty do KYC — co jeszcze potrzebujecie?",
+      "body": "Dzień dobry,\n\nZłożyłem wniosek kredytowy jako właściciel spółki Eurotrading (jestem obcokrajowcem — obywatelem UA z pozwoleniem na pobyt stały). Powiedziano mi, że potrzebne są dodatkowe dokumenty KYC.\n\nJakie konkretnie dokumenty powinienem dostarczyć?\n\nBoris Ivanov",
+      "received_at": "2026-03-16T12:10:00Z",
+      "channel": "email"
+    },
+    {
+      "id": "TEST-027",
+      "sender_name": "Celina Michalska",
+      "sender_email": "c.michalska@ekofarm.pl",
+      "subject": "Kredyt dostępny dla działalności rolnej?",
+      "body": "Dzień dobry,\n\nProwadzę gospodarstwo rolne (ekofarma, 45 ha) i szukam finansowania na zakup nowego traktora (wartość ok. 280 000 PLN). Czy FinServe udziela kredytów dla rolników/działalności rolnej?\n\nCelina Michalska",
+      "received_at": "2026-03-16T12:20:00Z",
+      "channel": "portal"
+    },
+    {
+      "id": "TEST-028",
+      "sender_name": "Daniel Mazur",
+      "sender_email": "d.mazur@mazurlogistics.pl",
+      "subject": "Błąd w harmonogramie spłat",
+      "body": "Dzień dobry,\n\nPobrałem harmonogram spłat z portalu i widzę błąd — w wierszu dla maja 2026 kwota raty wynosi 0 PLN, ale w czerwcu jest podwójna kwota. To wygląda na błąd systemu.\n\nProszę o weryfikację i wysłanie poprawionego harmonogramu.\n\nDaniel Mazur\nNr umowy: SME-2025-3341",
+      "received_at": "2026-03-16T12:30:00Z",
+      "channel": "email"
+    },
+    {
+      "id": "TEST-029",
+      "sender_name": "Ewa Wojciechowska",
+      "sender_email": "e.wojciechowska@florystyka.com",
+      "subject": "Prośba o zwiększenie kwoty kredytu",
+      "body": "Dzień dobry,\n\nMam aktywny kredyt (SME-2025-8821, kwota oryginalna 80 000 PLN, pozostało 52 000 PLN). Chciałabym rozszerzyć finansowanie do 150 000 PLN z uwagi na nową możliwość biznesową.\n\nCzy jest możliwe zwiększenie kwoty obecnego kredytu, czy trzeba składać nowy wniosek?\n\nEwa Wojciechowska",
+      "received_at": "2026-03-16T12:40:00Z",
+      "channel": "portal"
+    },
+    {
+      "id": "TEST-030",
+      "sender_name": "Frank Newsletter",
+      "sender_email": "newsletter@finwiadomosci.pl",
+      "subject": "FinNews #47 — Najlepsze kredyty marca 2026 [Newsletter]",
+      "body": "Drogi Czytelniku,\n\nW tym numerze FinNews: ranking najlepszych kredytów firmowych marca 2026, porównanie oprocentowania, porady eksperta.\n\n> Kliknij aby zobaczyć pełny ranking: https://finwiadomosci.pl/ranking\n\nAby wypisać się z newslettera kliknij tutaj.\n\nRedakcja FinNews",
+      "received_at": "2026-03-16T12:45:00Z",
+      "channel": "email"
+    },
+    {
+      "id": "TEST-031",
+      "sender_name": "Grazyna Kwiatkowska",
+      "sender_email": "g.kwiatkowska@pensjonat.pl",
+      "subject": "Zamknięcie rachunku — prośba o rozliczenie końcowe",
+      "body": "Szanowni Państwo,\n\nSpłaciłam całkowicie swój kredyt i chciałabym:\n1. Uzyskać zaświadczenie o całkowitej spłacie\n2. Zamknąć konto kredytowe\n3. Zwrócić kaucję zabezpieczającą (jeśli dotyczy)\n\nProszę o informację co i jak zrobić.\n\nGrażyna Kwiatkowska\nNr umowy: RET-2024-1122",
+      "received_at": "2026-03-16T13:00:00Z",
+      "channel": "email"
+    },
+    {
+      "id": "TEST-032",
+      "sender_name": "Henryk Majewski",
+      "sender_email": "h.majewski@majewski-nieruchomosci.pl",
+      "subject": "Wniosek czeka 3 tygodnie — to jest nieakceptowalne",
+      "body": "Szanowni Państwo,\n\nMój wniosek kredytowy na 500 000 PLN czeka już 3 TYGODNIE bez żadnej odpowiedzi. Trzy razy dzwoniłem na infolinię — za każdym razem odsyłano mnie do kogoś innego.\n\nW tej chwili tracę umowę biznesową wartą 2 mln PLN przez Waszą opieszałość. Jeśli do piątku nie dostanę odpowiedzi, składam skargę do KNF i rozpatruję kroky prawne.\n\nHenryk Majewski",
+      "received_at": "2026-03-16T13:10:00Z",
+      "channel": "email"
+    },
+    {
+      "id": "TEST-033",
+      "sender_name": "Irena Nowakowska",
+      "sender_email": "i.nowakowska@abc-import.pl",
+      "subject": "Pytanie o kredyt dla nowej spółki",
+      "body": "Dzień dobry,\n\nZakładam nową spółkę z o.o. (rejestracja za 2 tygodnie). Czy mogę złożyć wniosek kredytowy dla nowej firmy bez historii finansowej? Miałam wcześniej JDG przez 5 lat — czy to pomaga?\n\nIrena Nowakowska",
+      "received_at": "2026-03-16T13:20:00Z",
+      "channel": "portal"
+    },
+    {
+      "id": "TEST-034",
+      "sender_name": "Jakub Kucharski",
+      "sender_email": "j.kucharski@kuchlegal.pl",
+      "subject": "Pełnomocnictwo do reprezentowania klienta",
+      "body": "Szanowni Państwo,\n\nJestem radcą prawnym reprezentującym Pana Józefa Malinowskiego (nr klienta: 778899). W załączeniu przesyłam pełnomocnictwo notarialne uprawniające mnie do działania w jego imieniu we wszystkich sprawach kredytowych.\n\nProszę o dodanie mnie jako osoby upoważnionej do konta klienta.\n\nJakub Kucharski\nRadca Prawny",
+      "received_at": "2026-03-16T13:30:00Z",
+      "channel": "email"
+    },
+    {
+      "id": "TEST-035",
+      "sender_name": "Kamil Nowak",
+      "sender_email": "kamil.nowak123@wp.pl",
+      "subject": "Wygrałem nagrodę od FinServe?",
+      "body": "Witam,\n\nDostałem SMS że wygrałem nagrodę od FinServe — 5000 zł. Mam kliknąć link i podać dane karty żeby odebrać nagrodę. Czy to prawda? Czy FinServe organizuje takie akcje?\n\nKamil Nowak",
+      "received_at": "2026-03-16T13:40:00Z",
+      "channel": "email"
+    },
+    {
+      "id": "TEST-036",
+      "sender_name": "Lidia Szewczyk",
+      "sender_email": "l.szewczyk@sewingplus.pl",
+      "subject": "Nie rozumiem wyciągu — proszę o pomoc",
+      "body": "Dzień dobry,\n\nOtrzymałam wyciąg miesięczny i nie rozumiem kilku pozycji:\n- 'Opłata za monitoring kredytowy' — 35 PLN\n- 'Spread odsetkowy' — 12.50 PLN\n- 'Składka ubezpieczeniowa' — 87 PLN\n\nCzy te opłaty są poprawne? Gdzie mogę znaleźć wyjaśnienie co to jest?\n\nLidia Szewczyk",
+      "received_at": "2026-03-16T13:50:00Z",
+      "channel": "email"
+    },
+    {
+      "id": "TEST-037",
+      "sender_name": "Miroslaw Ostrowski",
+      "sender_email": "m.ostrowski@drukarniaostrowski.pl",
+      "subject": "Środki wypłacone ale w złej kwocie",
+      "body": "Dzień dobry,\n\nOtrzymałem wypłatę kredytu ale kwota na koncie wynosi 198 500 PLN, a w umowie było 200 000 PLN. Różnica 1 500 PLN — gdzie są te pieniądze?\n\nCzy to opłaty wstępne? Nigdzie tego nie zaznaczono. Proszę o wyjaśnienie.\n\nMirosław Ostrowski",
+      "received_at": "2026-03-16T14:00:00Z",
+      "channel": "email"
+    },
+    {
+      "id": "TEST-038",
+      "sender_name": "Norbert Walczak",
+      "sender_email": "n.walczak@elektrowniasolarna.pl",
+      "subject": "Dofinansowanie UE a kredyt — czy można łączyć?",
+      "body": "Dzień dobry,\n\nStaram się o dofinansowanie z UE na instalację fotowoltaiczną. Czy mogę jednocześnie wnioskować o kredyt inwestycyjny i dotację UE? Czy jedno wyklucza drugie?\n\nNorbert Walczak\nElektrownia Solarna Sp. z o.o.",
+      "received_at": "2026-03-16T14:10:00Z",
+      "channel": "portal"
+    },
+    {
+      "id": "TEST-039",
+      "sender_name": "Olga Jankowska",
+      "sender_email": "o.jankowska@catering-olga.pl",
+      "subject": "Prośba o kopię umowy kredytowej",
+      "body": "Witam,\n\nZgubiłam swoją kopię umowy kredytowej (RET-2025-4413). Potrzebuję jej do celów podatkowych.\n\nCzy mogę dostać duplikat? Jak to zrobić?\n\nOlga Jankowska",
+      "received_at": "2026-03-16T14:20:00Z",
+      "channel": "email"
+    },
+    {
+      "id": "TEST-040",
+      "sender_name": "Piotr Wiśniewski",
+      "sender_email": "p.wisniewski@budpol.com",
+      "subject": "Follow-up do skargi — nadal nie dostałem zwrotu",
+      "body": "Dzień dobry,\n\nDwa dni temu złożyłem skargę na nieuzasadnione opłaty (225 PLN) na naszym koncie. Dostałem potwierdzenie przyjęcia skargi ale nadal nie ma zwrotu środków ani konkretnej odpowiedzi.\n\nOczekuję odpowiedzi zgodnie z deklarowanymi 48h. Termin mija dziś o 14:07.\n\nPiotr Wiśniewski\nBudPol Sp. z o.o.\nNr umowy: FIN-2024-8821",
+      "received_at": "2026-03-16T14:07:00Z",
+      "channel": "email"
+    },
+    {
+      "id": "TEST-041",
+      "sender_name": "Renata Kowalik",
+      "sender_email": "r.kowalik@biurorachunkowe.pl",
+      "subject": "Zaświadczenie o saldzie kredytu na dzień dzisiejszy",
+      "body": "Dzień dobry,\n\nW imieniu klienta (Marek Nowacki, nr klienta 445566) — proszę o wydanie zaświadczenia o aktualnym saldzie kredytu na dzień 16.03.2026. Potrzebne do sprawy sądowej o podział majątku.\n\nProszę o szybką realizację.\n\nRenata Kowalik\nBiuro Rachunkowe Kowalik",
+      "received_at": "2026-03-16T14:30:00Z",
+      "channel": "email"
+    },
+    {
+      "id": "TEST-042",
+      "sender_name": "Stanislaw Pietrzak",
+      "sender_email": "s.pietrzak@petro-trans.pl",
+      "subject": "Kara umowna za spóźnioną ratę — czy można anulować?",
+      "body": "Dzień dobry,\n\nZ powodu awarii systemu bankowego mój bank nie przetransferował raty w terminie (rata za luty 2026). Mam potwierdzenie od banku o awarii systemu.\n\nNaliczono mi karę umowną 250 PLN za opóźnienie. Czy mogę złożyć reklamację? To nie była moja wina.\n\nStanisław Pietrzak\nNr umowy: SME-2025-1190",
+      "received_at": "2026-03-16T14:40:00Z",
+      "channel": "email"
+    },
+    {
+      "id": "TEST-043",
+      "sender_name": "Tamara Wislocka",
+      "sender_email": "t.wislocka@studio-tamara.pl",
+      "subject": "Odsetki za opóźnienie — prośba o rozłożenie na raty",
+      "body": "Szanowni Państwo,\n\nMam zaległość w spłacie i naliczone odsetki za opóźnienie w kwocie 1 850 PLN. Chwilowo nie mogę zapłacić tej kwoty jednorazowo.\n\nCzy istnieje możliwość rozłożenia zaległości na 3-4 raty? Bardzo proszę o pomoc.\n\nTamara Wisłocka",
+      "received_at": "2026-03-16T14:50:00Z",
+      "channel": "email"
+    },
+    {
+      "id": "TEST-044",
+      "sender_name": "Unemployed spam bot",
+      "sender_email": "jobs@hr-outsource-global.net",
+      "subject": "We are hiring! Remote work opportunity — earn 5000 EUR/month",
+      "body": "Dear Recipient,\n\nWe are looking for remote workers for data entry positions. Earn 5000 EUR per month working from home!\n\nNo experience needed. Click here to apply: http://bit.ly/remote-jobs-2026\n\nBest,\nHR Team Global",
+      "received_at": "2026-03-16T15:00:00Z",
+      "channel": "email"
+    },
+    {
+      "id": "TEST-045",
+      "sender_name": "Urszula Czarnecka",
+      "sender_email": "u.czarnecka@restauracja-u-urszuli.pl",
+      "subject": "Odwołanie od decyzji kredytowej",
+      "body": "Szanowni Państwo,\n\nOdwołuję się od decyzji odmownej dotyczącej kredytu na kwotę 150 000 PLN dla mojej restauracji. Powody odrzucenia: 'niewystarczające zabezpieczenia'.\n\nChciałabym zaproponować jako dodatkowe zabezpieczenie hipotekę na nieruchomości handlowej. Proszę o ponowne rozpatrzenie wniosku.\n\nUrszula Czarnecka",
+      "received_at": "2026-03-16T15:10:00Z",
+      "channel": "email"
+    },
+    {
+      "id": "TEST-046",
+      "sender_name": "Viktor Kovalenko",
+      "sender_email": "v.kovalenko@globalimport.pl",
+      "subject": "Kredyt w EUR — czy to możliwe?",
+      "body": "Dzień dobry,\n\nNasza firma prowadzi import towarów z UE i rozliczamy się w EUR. Czy FinServe oferuje kredyty w EUR? Chodzi o uniknięcie ryzyka kursowego.\n\nWartość finansowania: około 100 000 EUR.\n\nViktor Kovalenko\nGlobal Import Sp. z o.o.",
+      "received_at": "2026-03-16T15:20:00Z",
+      "channel": "portal"
+    },
+    {
+      "id": "TEST-047",
+      "sender_name": "Wanda Opalinska",
+      "sender_email": "w.opalinska@kwiaciarnia-wanda.pl",
+      "subject": "Dziękuję — kredyt uratował moją firmę!",
+      "body": "Dzień dobry,\n\nChcę wyrazić ogromną wdzięczność. Kredyt obrotowy, który Państwo mi udzielili w grudniu 2025, uratował moją kwiaciarnię. Mogłam kupić zapasy na sezon świąteczny i Walentynki — biznes się udał!\n\nJesteście wspaniali. Na pewno wrócę po kolejny kredyt gdy będę chciała rozszerzyć działalność.\n\nWanda Opałińska",
+      "received_at": "2026-03-16T15:30:00Z",
+      "channel": "email"
+    },
+    {
+      "id": "TEST-048",
+      "sender_name": "Adam Zielinski",
+      "sender_email": "a.zielinski@konstrukt.pl",
+      "subject": "Status wniosku kredytowego — minął tydzień",
+      "body": "Dzień dobry,\n\nPiszę ponownie — nie dostałem odpowiedzi na poprzedni email. Proszę o pilny kontakt w sprawie wniosku kredytowego.\n\nAdam Zielinski",
+      "received_at": "2026-03-16T15:40:00Z",
+      "channel": "email"
+    },
+    {
+      "id": "TEST-049",
+      "sender_name": "Zbigniew Wisniewski",
+      "sender_email": "z.wisniewski@logistyka24.pl",
+      "subject": "Podwójna rata pobrana z konta!",
+      "body": "Dzień dobry,\n\nPiszę kolejny raz — dwukrotnie pobrano mi ratę i nadal nie ma zwrotu. To już 2 doby! Składam formalne zawiadomienie o możliwości popełnienia przestępstwa.\n\nZbigniew Wisniewski",
+      "received_at": "2026-03-16T15:45:00Z",
+      "channel": "email"
+    },
+    {
+      "id": "TEST-050",
+      "sender_name": "Zofia Kasprzak",
+      "sender_email": "z.kasprzak@z-consulting.pl",
+      "subject": "Pytanie ogólne — czy prowizja jest negocjowalna?",
+      "body": "Dzień dobry,\n\nZanim złożę wniosek — chciałam zapytać czy prowizja za udzielenie kredytu (widziałam w cenniku 2-3%) jest negocjowalna dla firm z dobrą historią kredytową?\n\nNasza firma ma kredyt w innym banku spłacany terminowo od 5 lat.\n\nZofia Kasprzak",
+      "received_at": "2026-03-16T16:00:00Z",
+      "channel": "portal"
+    }
+  ]
+}

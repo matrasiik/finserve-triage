@@ -1,0 +1,74 @@
+{
+  "articles": [
+    {
+      "id": "KB-001",
+      "category": "loan_application_status",
+      "title": "Loan Application Timeline and Status Updates",
+      "content": "Standard processing times: SME loans 5-10 business days, retail loans 2-5 business days. Clients can track status via the portal under 'My Applications'. Credit committee meets every Tuesday and Thursday. If additional documents are required, the client receives an email within 48 hours of submission.",
+      "standard_response_template": "Dear {name}, thank you for your application submitted on {date}. Your application is currently {status}. Standard processing for {loan_type} loans takes {timeline}. You can track your application status in real time via our client portal. If we require any additional information, our credit team will contact you within 48 hours. For urgent queries, please call our credit team at +48 22 123 4567."
+    },
+    {
+      "id": "KB-002",
+      "category": "documentation_required",
+      "title": "Required Documents for Loan Applications",
+      "content": "SME loans: last 2 years financial statements, last 6 months bank statements, company registration documents (KRS/CEIDG), NIP certificate, business plan for loans over 500k PLN. Retail loans: last 3 months payslips or income certificate, ID document, last 3 months bank statements. All documents must be submitted via the portal or as certified copies.",
+      "standard_response_template": "Dear {name}, to complete your application we require the following documents: {document_list}. Please upload them via the client portal under 'My Documents', or send certified copies to our office. Once received, processing will resume within 2 business days."
+    },
+    {
+      "id": "KB-003",
+      "category": "payment_repayment",
+      "title": "Repayment Schedule and Payment Methods",
+      "content": "Payments are due on the date specified in the loan agreement. Accepted methods: bank transfer, direct debit (recommended), portal payment. Direct debit setup available in the portal. Late payment grace period: 5 business days before penalty applies. Contact the team 5 days in advance to reschedule a payment date.",
+      "standard_response_template": "Dear {name}, your repayment is due on {due_date} for the amount of {amount} PLN. You can make payment via bank transfer to account {account_number}, or log in to the portal to pay directly. To set up automatic direct debit, please visit the 'Payment Settings' section in your portal. For payment date changes, please contact us at least 5 business days in advance."
+    },
+    {
+      "id": "KB-004",
+      "category": "payment_repayment",
+      "title": "Payment Holiday / Deferral",
+      "content": "Clients may request one payment holiday per calendar year for retail loans, and up to two for SME loans, subject to good standing (no missed payments in last 12 months). Request must be submitted at least 10 business days before the due date. Approval takes 3-5 business days. The deferred amount is spread over the remaining loan term.",
+      "standard_response_template": "Dear {name}, payment holidays are available subject to your account standing. To apply, please submit a request via the portal under 'Loan Management > Payment Holiday', at least 10 business days before your due date. Our team will review and respond within 3-5 business days."
+    },
+    {
+      "id": "KB-005",
+      "category": "disbursement",
+      "title": "Loan Disbursement Timeline",
+      "content": "After final approval, disbursement is processed within 2 business days to the bank account provided in the application. SME loans above 1M PLN may require additional compliance checks adding 1-2 business days. The client receives a disbursement confirmation email with transaction reference. If funds are not received after 3 business days of approval, contact the operations team.",
+      "standard_response_template": "Dear {name}, congratulations on your approved loan. Disbursement to your account ending in {account_last4} will be processed within 2 business days. You will receive a confirmation email once the transfer is initiated. If you do not receive funds within 3 business days, please contact our operations team at operations@finserve.pl or +48 22 123 4568."
+    },
+    {
+      "id": "KB-006",
+      "category": "fees_interest",
+      "title": "Fees, Interest Rates and Charges",
+      "content": "All fees are detailed in the loan agreement and the product fee schedule available on the website. Common fees: origination fee (1-2% of loan amount, one-time), monthly account maintenance fee (25-50 PLN depending on product), late payment fee (50 PLN + 0.1% of overdue amount per day). Interest rates are variable or fixed as agreed in the contract. Rate changes are communicated 30 days in advance.",
+      "standard_response_template": "Dear {name}, all applicable fees and interest rates for your loan are specified in your loan agreement (section {section}). You can view your current fee schedule in the portal under 'My Loan > Fee Schedule'. If you believe there is a discrepancy, please provide the specific charge date and amount and our finance team will investigate within 3 business days."
+    },
+    {
+      "id": "KB-007",
+      "category": "early_repayment",
+      "title": "Early Repayment / Prepayment",
+      "content": "Clients may make full or partial early repayment at any time. Early repayment fee: 1% of prepaid amount for repayments within first 12 months; no fee after 12 months (retail); SME loans subject to contract terms. To initiate: submit request via portal or contact operations team. Confirmation and settlement calculation provided within 2 business days.",
+      "standard_response_template": "Dear {name}, you may make an early repayment at any time. An early repayment fee of 1% applies if you are within the first 12 months of your loan. To proceed, please submit a request via the portal under 'Loan Management > Early Repayment', or contact our operations team. We will provide a settlement figure within 2 business days."
+    },
+    {
+      "id": "KB-008",
+      "category": "account_management",
+      "title": "Portal Access and Account Management",
+      "content": "The client portal is available at portal.finserve.pl. To reset password: click 'Forgot Password' on login page, enter registered email. For account lockout after 5 failed attempts, contact support. To update personal details or contact information, submit a Change of Details form via the portal with supporting ID document. Portal support hours: Mon-Fri 8:00-20:00, Sat 9:00-14:00.",
+      "standard_response_template": "Dear {name}, for portal access issues please try resetting your password at portal.finserve.pl/reset. If your account is locked, please contact our support team at support@finserve.pl or call +48 22 123 4569 (Mon-Fri 8:00-20:00). For security reasons, we cannot reset accounts via email — please call us directly with your ID ready."
+    },
+    {
+      "id": "KB-009",
+      "category": "complaint",
+      "title": "Complaint Handling Process",
+      "content": "Formal complaints must be acknowledged within 24 hours and resolved within 15 business days (regulatory requirement). To file a formal complaint: use the portal Complaints section, email complaints@finserve.pl, or write to our registered office. Complaints about charges require account statement review by finance team. Escalations beyond 15 business days must be approved by the Head of Client Support.",
+      "standard_response_template": "Dear {name}, we are sorry to hear about your experience. We take all complaints seriously and are committed to resolving this promptly. Your complaint has been registered as {complaint_id} and assigned to our team for investigation. We will provide a full response within 15 business days as required by regulation. If you have additional information to share, please reply to this email or call +48 22 123 4570."
+    },
+    {
+      "id": "KB-010",
+      "category": "account_management",
+      "title": "Updating Bank Account Details for Repayments",
+      "content": "To update the bank account for loan repayments, clients must submit a Bank Account Change form available in the portal under 'Account Settings > Payment Details'. The form requires a copy of a recent bank statement showing the new account number. Changes take effect within 3 business days and apply to the next repayment due date.",
+      "standard_response_template": "Dear {name}, to update your repayment bank account, please download the Bank Account Change form from the portal (Account Settings > Payment Details), complete it, and attach a recent bank statement showing the new account number. Submit via the portal or email to operations@finserve.pl. Changes will take effect within 3 business days."
+    }
+  ]
+}

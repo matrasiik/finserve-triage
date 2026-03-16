@@ -1,0 +1,38 @@
+# Environment & secrets
+.env
+*.env
+
+# Database (generated at runtime)
+.tmp/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# ML model cache (sentence-transformers downloads automatically)
+.cache/
+models/
+
+# ChromaDB vector store (rebuilt via py tools/build_kb.py)
+data/chroma_db/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp

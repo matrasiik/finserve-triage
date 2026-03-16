@@ -1,0 +1,74 @@
+{
+  "templates": [
+    {
+      "id": "TPL-001",
+      "category": "loan_application_status",
+      "scenario": "Klient pyta o status wniosku — brak odpowiedzi od ponad tygodnia",
+      "tone": "empathetic",
+      "template": "Dzien dobry {sender_name},\n\nDziekuje za kontakt i przepraszam za brak aktualizacji w sprawie Twojego wniosku.\n\nNatychmiast przekazuje Twoja sprawe do zespolu kredytowego z prosba o pilna odpowiedz. Dla kredytow {loan_type} standardowy czas rozpatrzenia wynosi {timeline}. Nasz zespol skontaktuje sie z Toba w ciagu 24 godzin z dokladnym statusem.\n\nStatus wniosku mozesz tez sledzic w portalu klienta (zakladka Moje aplikacje).\n\nPrzepraszam za niedogodnosci i dziekuje za cierpliwosc.\n\nZ powazaniem,\nZespol FinServe"
+    },
+    {
+      "id": "TPL-002",
+      "category": "loan_application_status",
+      "scenario": "Klient pyta o status wniosku — standardowe zapytanie",
+      "tone": "professional",
+      "template": "Dzien dobry {sender_name},\n\nDziekuje za kontakt.\n\nPanski/Pani wniosek jest aktualnie w trakcie rozpatrywania przez nasz zespol kredytowy. Standardowy czas rozpatrzenia wynosi {timeline}. Jesli bedziemy potrzebowac dodatkowych dokumentow, skontaktujemy sie z Toba mailowo w ciagu 48 godzin.\n\nAktualizacje statusu dostepne sa w portalu klienta.\n\nZ powazaniem,\nZespol FinServe"
+    },
+    {
+      "id": "TPL-003",
+      "category": "complaint",
+      "scenario": "Formalna skarga na nieoczekiwane oplaty z grozba eskalacji regulacyjnej",
+      "tone": "formal_apologetic",
+      "template": "Szanowny/a {sender_name},\n\nDziekuje za zgloszenie. Traktujemy Twoja skarge z najwyzsza powaga.\n\nTwoja skarga zostala zarejestrowana pod numerem {complaint_id} i przypisana do naszego zespolu ds. zgodnosci. Zobowiazujemy sie do:\n1. Zbadania podstawy naliczenia wskazanych oplat\n2. Udzielenia pisemnej odpowiedzi w terminie 15 dni roboczych\n3. Zwrotu oplat, jesli zostaly naliczone blednie\n\nW razie pytan prosze powolywac sie na numer sprawy: {complaint_id}.\n\nZ powazaniem,\nZespol FinServe\nDepartament Zgodnosci i Obslugi Klienta"
+    },
+    {
+      "id": "TPL-004",
+      "category": "complaint",
+      "scenario": "Nieformalna skarga na jakosc obslugi",
+      "tone": "empathetic",
+      "template": "Dzien dobry {sender_name},\n\nBardzo mi przykro slyszec o Twoich doswiadczeniach. Twoja opinia jest dla nas wazna.\n\nPrzekazalem/am Twoja sprawe do przelozone odpowiedzialnego za jakosc obslugi. Skontaktujemy sie z Toba w ciagu 2 dni roboczych.\n\nDziekuje za podzielenie sie opinia.\n\nZ powazaniem,\nZespol FinServe"
+    },
+    {
+      "id": "TPL-005",
+      "category": "account_management",
+      "scenario": "Brak dostepu do portalu — problem z logowaniem lub resetem hasla",
+      "tone": "helpful_urgent",
+      "template": "Dzien dobry {sender_name},\n\nRozumiem, ze to pilna sytuacja i chce pomoc jak najszybciej.\n\nProsze sprobowac zresetowac haslo pod adresem portal.finserve.pl/reset. Jesli email resetujacy nie dociera, sprawdz folder spam lub zadzwon na +48 22 123 4569 (pon.-pt. 8:00-20:00).\n\nAby dokonac platnosci bez dostepu do portalu, mozesz wykonac przelew bankowy na nasze konto: {account_number}, podajac numer umowy w tytule.\n\nJestem do dyspozycji.\n\nZ powazaniem,\nZespol FinServe"
+    },
+    {
+      "id": "TPL-006",
+      "category": "early_repayment",
+      "scenario": "Klient pyta o mozliwosc i warunki wczesniejszej splaty",
+      "tone": "informative_positive",
+      "template": "Dzien dobry {sender_name},\n\nOczywiscie, wczesniejsza splata jest mozliwa w dowolnym momencie.\n\nWARUNKI OPLAT:\n- W ciagu pierwszych 12 miesiecy: oplata 1% od kwoty splaty\n- Po 12 miesiacach: brak oplaty\n\nJak zlozyc wniosek:\n1. Portal klienta: Moje Umowy > Wczesniejsza splata\n2. Email: operations@finserve.pl\n\nW ciagu 2 dni roboczych otrzymasz zestawienie kwoty do splaty.\n\nZ powazaniem,\nZespol FinServe"
+    },
+    {
+      "id": "TPL-007",
+      "category": "payment_repayment",
+      "scenario": "Klient pyta o zmiane daty lub odroczenie platnosci",
+      "tone": "professional",
+      "template": "Dzien dobry {sender_name},\n\nOdroczenie platnosci jest mozliwe po spelnieniu warunkow:\n- Brak zaleglosci przez ostatnie 12 miesiecy\n- Wniosek zlozony min. 10 dni roboczych przed terminem\n\nAby zlozyc wniosek: portal klienta > Zarzadzanie kredytem > Odroczenie platnosci. Decyzja w ciagu 3-5 dni roboczych.\n\nZ powazaniem,\nZespol FinServe"
+    },
+    {
+      "id": "TPL-008",
+      "category": "fees_interest",
+      "scenario": "Klient pyta o oplaty lub oprocentowanie widoczne na wyciagu",
+      "tone": "informative",
+      "template": "Dzien dobry {sender_name},\n\nWszystkie oplaty i oprocentowanie sa szczegolowo opisane w umowie kredytowej oraz w harmonogramie oplat dostepnym w portalu klienta (Moj kredyt > Harmonogram oplat).\n\nJesli uwazasz, ze dana oplata jest naliczona blednie, podaj:\n- Date naliczenia\n- Kwote\n- Tytul oplaty z wyciagu\n\nNasz zespol finansowy zbada sprawe w ciagu 3 dni roboczych.\n\nZ powazaniem,\nZespol FinServe"
+    },
+    {
+      "id": "TPL-009",
+      "category": "disbursement",
+      "scenario": "Klient pyta kiedy srodki wplyna na konto po zatwierdzeniu wniosku",
+      "tone": "positive_informative",
+      "template": "Dzien dobry {sender_name},\n\nGratulacje zatwierdzonego kredytu!\n\nSrodki zostana przelane na konto wskazane we wniosku w ciagu 2 dni roboczych od zatwierdzenia. Po realizacji przelewu otrzymasz potwierdzenie mailowe.\n\nJesli srodki nie pojawia sie po 3 dniach roboczych: operations@finserve.pl lub +48 22 123 4568.\n\nZ powazaniem,\nZespol FinServe"
+    },
+    {
+      "id": "TPL-010",
+      "category": "documentation_required",
+      "scenario": "Klient nie dostarczyl wszystkich wymaganych dokumentow",
+      "tone": "helpful",
+      "template": "Dzien dobry {sender_name},\n\nDziekuje za zlozenie wniosku. Aby kontynuowac jego rozpatrzenie, potrzebujemy nastepujacych dokumentow:\n\n{document_list}\n\nProsze przeslac dokumenty przez portal klienta lub jako poswiadczone kopie. Po otrzymaniu kompletu dokumentow przetwarzanie zostanie wznowione w ciagu 2 dni roboczych.\n\nZ powazaniem,\nZespol FinServe"
+    }
+  ]
+}

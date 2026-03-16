@@ -1,0 +1,67 @@
+{
+  "tickets": [
+    {
+      "id": "TKT-001",
+      "sender_name": "Marek Kowalski",
+      "sender_email": "m.kowalski@techsolutions.pl",
+      "subject": "Brak decyzji kredytowej po 2 tygodniach — kiedy dostanę odpowiedź?",
+      "body": "Dzień dobry,\n\nZłożyłem wniosek o kredyt dla mojej firmy TechSolutions Sp. z o.o. dwa tygodnie temu na kwotę 350 000 PLN. Do tej pory nie otrzymałem żadnej informacji ani decyzji. Nie wiem nawet czy wniosek w ogóle do Państwa dotarł. Wysłałem wszystkie wymagane dokumenty razem z wnioskiem.\n\nProszę o pilną informację — kiedy mogę spodziewać się decyzji? Mam zaplanowane inwestycje, które zależą od tej decyzji i nie mogę czekać w nieskończoność.\n\nPozdrawiam,\nMarek Kowalski\nPrezes TechSolutions Sp. z o.o.",
+      "received_at": "2026-03-16T09:14:00Z",
+      "channel": "email"
+    },
+    {
+      "id": "TKT-002",
+      "sender_name": "Anna Nowak",
+      "sender_email": "anna.nowak@gmail.com",
+      "subject": "Nie mogę zalogować się do portalu — jutro termin spłaty!",
+      "body": "Witam,\n\nOd wczoraj nie mogę zalogować się do portalu klientów. Próbowałam zresetować hasło ale nie dochodzi do mnie email resetujący. Sprawdziłam spam — nic tam nie ma.\n\nTo jest bardzo pilne, bo jutro mam termin spłaty raty i chcę zapłacić przez portal. Nie chcę mieć opóźnienia w spłacie.\n\nProszę o szybką pomoc!\n\nAnna Nowak\nNumer klienta: 789456",
+      "received_at": "2026-03-16T11:32:00Z",
+      "channel": "email"
+    },
+    {
+      "id": "TKT-003",
+      "sender_name": "Piotr Wiśniewski",
+      "sender_email": "p.wisniewski@budpol.com",
+      "subject": "SKARGA: Naliczone opłaty których nie rozumiem — żądam wyjaśnienia",
+      "body": "Szanowni Państwo,\n\nZ absolutnym oburzeniem stwierdzam, że na moim wyciągu za marzec 2026 pojawiły się dwie opłaty, o których nikt mnie nie informował:\n1. Opłata administracyjna: 150 PLN\n2. Opłata za 'obsługę dodatkową': 75 PLN\n\nNigdzie w mojej umowie nie ma mowy o tych opłatach. Nikt mnie nie poinformował o ich wprowadzeniu. To jest niedopuszczalne i prawdopodobnie niezgodne z prawem.\n\nŻądam:\n1. Natychmiastowego wyjaśnienia podstawy prawnej tych opłat\n2. Zwrotu pobranych środków\n3. Pisemnego potwierdzenia, że nie będą naliczane w przyszłości\n\nJeśli nie otrzymam satysfakcjonującej odpowiedzi w ciągu 48 godzin, złożę skargę do KNF oraz rzecznika finansowego.\n\nPiotr Wiśniewski\nDyrektor Finansowy, BudPol Sp. z o.o.\nNumer umowy: FIN-2024-8821",
+      "received_at": "2026-03-16T14:07:00Z",
+      "channel": "email"
+    },
+    {
+      "id": "TKT-004",
+      "sender_name": "Katarzyna Wróbel",
+      "sender_email": "k.wrobel@prywatna.pl",
+      "subject": "Pytanie o możliwość wcześniejszej spłaty kredytu",
+      "body": "Dzień dobry,\n\nMam kredyt gotówkowy od 8 miesięcy (umowa nr RET-2025-4412). Niedawno dostałam premię w pracy i zastanawiam się nad wcześniejszą spłatą całego kredytu lub jego części.\n\nChciałabym wiedzieć:\n- Czy jest możliwa wcześniejsza spłata?\n- Czy są jakieś opłaty za wcześniejszą spłatę?\n- Jak to zrobić technicznie?\n\nDziękuję za odpowiedź,\nKatarzyna Wróbel",
+      "received_at": "2026-03-16T15:55:00Z",
+      "channel": "portal"
+    },
+    {
+      "id": "TKT-006",
+      "sender_name": "Promotion Team",
+      "sender_email": "noreply@best-offers-2026.xyz",
+      "subject": "🎉 Congratulations! You've been selected for an exclusive business loan offer!",
+      "body": "Dear Business Owner,\n\nYou have been SELECTED for our EXCLUSIVE loan offer up to 500,000 PLN with 0% interest for the first 12 months!\n\nThis offer expires in 24 hours. Click here to claim: http://bit.ly/loan-offer-xyz\n\nNo documents required! Instant approval guaranteed!\n\nBest regards,\nBusiness Finance Team\n\nTo unsubscribe click here.",
+      "received_at": "2026-03-16T08:05:00Z",
+      "channel": "email"
+    },
+    {
+      "id": "TKT-007",
+      "sender_name": "Marek Kowalski",
+      "sender_email": "m.kowalski@techsolutions.pl",
+      "subject": "Brak decyzji kredytowej po 2 tygodniach — kiedy dostanę odpowiedź?",
+      "body": "Dzień dobry,\n\nPrzesyłam ponownie wiadomość — nie wiem czy poprzedni email dotarł. Wciąż czekam na decyzję w sprawie kredytu dla TechSolutions Sp. z o.o.\n\nPozdrawiam,\nMarek Kowalski",
+      "received_at": "2026-03-16T09:47:00Z",
+      "channel": "email"
+    },
+    {
+      "id": "TKT-005",
+      "sender_name": "Katarzyna Wróbel",
+      "sender_email": "k.wrobel@prywatna.pl",
+      "subject": "Chcę spłacić cały kredyt",
+      "body": "Dzień dobry,\n\nChodzi o to co omawiałyśmy ostatnio. Zdecydowałam — chcę spłacić całą kwotę kredytu. Zgadzam się na opłatę o której Pani pisała.\n\nCo mam teraz zrobić?\n\nKatarzyna Wróbel",
+      "received_at": "2026-03-16T17:20:00Z",
+      "channel": "email"
+    }
+  ]
+}
